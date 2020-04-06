@@ -10,6 +10,6 @@ The only time CC Search Extension connects to a remote server is when:
 CC Search Extension uses [CC Catalog API](https://api.creativecommons.engineering/) for the above-mentioned tasks, which itself is also an Open-Source project of Creative Commons. Please read the [Creative Commons Privacy Policy](https://creativecommons.org/privacy/) for more information about usage of your search data.
 
 The list of CC Catalog API endpoints used in the extension are:
-- [/image/search](https://api.creativecommons.engineering/#operation/image_search)
-- [/image/{identifier}](https://api.creativecommons.engineering/#operation/image_detail)
-- [/statistics/image](https://api.creativecommons.engineering/#operation/image_stats)
+- [/images](https://api.creativecommons.engineering/#operation/image_search)
+- [/images/{identifier}](https://api.creativecommons.engineering/#operation/image_detail)
+- [/sources](https://api.creativecommons.engineering/#operation/image_stats)
